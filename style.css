@@ -1,0 +1,28 @@
+body {
+  padding: 32px;
+  font-family: Helvetica, sans-serif;
+  background-color: rgb(185, 221, 243);
+}
+
+#car-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 20px;
+}
+
+.car-card {
+  border: 2px solid rgb(212, 212, 212);
+  border-radius: 12px;
+  padding: 0px 20px;
+  background-color: white;
+}
+
+.car-card h3 {
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+.inputs {
+  text-align: center;
+}
